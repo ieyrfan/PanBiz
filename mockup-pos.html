@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PanBiz — Mockup Skrin Jualan (Cerah)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+@import url("css/style.css");
+body{background:#d9ddd6;padding:20px;display:flex;justify-content:center}
+.frame{width:1280px;height:800px;background:var(--bg);border:3px solid #000;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.cap{position:absolute;bottom:24px;left:24px;color:#fff;font-family:var(--ui);font-size:13px;background:rgba(0,0,0,.6);padding:8px 12px;border-radius:8px}
+</style>
+</head>
+<body>
+<div class="frame">
+  <header class="topbar">
+    <div class="topbar-left"><span class="logo">Pan<b>Biz</b></span><span class="store-name">Kedai Demo</span></div>
+    <nav class="nav">
+      <button class="active">JUALAN</button><button>PRODUK</button><button>MEJA</button><button>PELANGGAN</button><button>STOK</button><button>LAPORAN</button><button>DAPUR</button>
+    </nav>
+    <div class="topbar-right">
+      <span><span class="net-dot"></span><span id="net-txt">ONLINE</span></span>
+      <span id="clock">14:32</span>
+      <span class="user-chip">CASH</span>
+      <button class="icon-btn">BM</button>
+      <button class="icon-btn">🌙</button>
+      <button class="btn-mini">LOG KELUAR</button>
+    </div>
+  </header>
+
+  <div style="flex:1;padding:18px;display:flex;flex-direction:column;gap:16px;min-height:0">
+    <div class="pos" style="flex:1">
+      <div class="pos-left">
+        <div class="cat-rail">
+          <button>SEMUA</button><button class="active">MAKANAN</button><button>MINUMAN</button><button>PENCUCI MULUT</button>
+        </div>
+        <div class="pos-main">
+          <input class="prod-search" placeholder="Cari produk (nama / PLU / barcode)...">
+          <div class="prod-grid">
+            <div class="prod"><div class="pname">Nasi Lemak Ayam</div><div class="pinfo"><span class="pprice num">RM 7.50</span><span class="pstock">Stok 40</span></div></div>
+            <div class="prod"><div class="pname">Nasi Goreng Ayam</div><div class="pinfo"><span class="pprice num">RM 8.00</span><span class="pstock">Stok 35</span></div></div>
+            <div class="prod"><div class="pname">Mee Goreng</div><div class="pinfo"><span class="pprice num">RM 6.50</span><span class="pstock">Stok 30</span></div></div>
+            <div class="prod"><div class="pname">Ayam Goreng</div><div class="pinfo"><span class="pprice num">RM 4.00</span><span class="pstock">Stok 50</span></div></div>
+            <div class="prod"><div class="pname">Nasi Ayam</div><div class="pinfo"><span class="pprice num">RM 9.00</span><span class="pstock" style="color:var(--yellow-t);font-weight:700">Stok 8</span></div></div>
+            <div class="prod out"><div class="pname">Lontong</div><div class="pinfo"><span class="pprice num">RM 5.50</span><span class="pstock">Stok 0</span></div></div>
+            <div class="prod"><div class="pname">Nasi Putih</div><div class="pinfo"><span class="pprice num">RM 1.50</span><span class="pstock">Stok 120</span></div></div>
+            <div class="prod"><div class="pname">Sup Kambing</div><div class="pinfo"><span class="pprice num">RM 10.00</span><span class="pstock">Stok 12</span></div></div>
+            <div class="prod"><div class="pname">Roti Canai</div><div class="pinfo"><span class="pprice num">RM 1.20</span><span class="pstock">Stok 80</span></div></div>
+            <div class="prod"><div class="pname">Telur Mata</div><div class="pinfo"><span class="pprice num">RM 1.00</span><span class="pstock">Stok 60</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="pos-right">
+        <div class="order-head">
+          <select><option>Makan Sini</option><option>Bungkus</option><option>Hantar</option></select>
+          <select><option>Meja -</option><option selected>M3</option></select>
+          <input placeholder="Pelanggan / No Tel" value="011-222333">
+        </div>
+        <div class="cart">
+          <div class="cart-item"><div class="ci-name">Nasi Lemak Ayam<div class="ci-note">📝 Kurang pedas</div></div><div class="qty"><button>-</button><span>2</span><button>+</button></div><div class="ci-price num">15.00</div><button class="ci-del">📝</button><button class="ci-del">✕</button></div>
+          <div class="cart-item"><div class="ci-name">Teh Tarik</div><div class="qty"><button>-</button><span>2</span><button>+</button></div><div class="ci-price num">5.00</div><button class="ci-del">📝</button><button class="ci-del">✕</button></div>
+          <div class="cart-item"><div class="ci-name">Ayam Goreng</div><div class="qty"><button>-</button><span>1</span><button>+</button></div><div class="ci-price num">4.00</div><button class="ci-del">📝</button><button class="ci-del">✕</button></div>
+        </div>
+        <div class="order-foot">
+          <div class="total-row"><span>Subtotal</span><span class="num">24.00</span></div>
+          <div class="total-row"><span>SST (6%)</span><span class="num">1.44</span></div>
+          <div class="total-row grand"><span>JUMLAH</span><span class="num">25.44</span></div>
+          <div class="pay-actions">
+            <button id="btn-hold">TUNDA</button><button id="btn-void">BATAL</button><button id="btn-pay">BAYAR</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="status-bar">
+      <span class="sb-item"><span class="sb-label">MEJA:</span><span class="sb-val">M3</span></span>
+      <span class="sb-item"><span class="sb-label">JENIS:</span><span class="sb-val">DINE</span></span>
+      <span class="sb-item"><span class="sb-label">PELANGGAN:</span><span class="sb-val">011-222333</span></span>
+      <span class="sb-item"><span class="sb-label">ITEM:</span><span class="sb-val">5</span></span>
+      <span class="sb-timer">⏱ 03:47</span>
+    </div>
+  </div>
+  <div class="cap">PanBiz POS — Skrin Jualan (Cerah) · 1280×800 · DM Sans + IBM Plex Mono</div>
+</div>
+</body>
+</html>
